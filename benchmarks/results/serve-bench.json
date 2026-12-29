@@ -1,0 +1,88 @@
+{
+  "project": "faithful",
+  "python_http_server": true,
+  "concurrency": 16,
+  "duration_s": 4.659,
+  "latency_by_path": {
+    "home": {
+      "path": "/",
+      "bytes": 5592,
+      "median_ms": 0.599,
+      "p95_ms": 0.765,
+      "min_ms": 0.527,
+      "max_ms": 0.852
+    },
+    "guide_html": {
+      "path": "/docs/transformers/main/en/quicktour",
+      "bytes": 130493,
+      "median_ms": 0.634,
+      "p95_ms": 0.711,
+      "min_ms": 0.591,
+      "max_ms": 0.718
+    },
+    "api_page_html": {
+      "path": "/docs/huggingface_hub/main/en/package_reference/cache",
+      "bytes": 72683,
+      "median_ms": 0.61,
+      "p95_ms": 0.673,
+      "min_ms": 0.565,
+      "max_ms": 0.673
+    },
+    "complex_html": {
+      "path": "/docs/transformers/main/en/main_classes/tokenizer",
+      "bytes": 429532,
+      "median_ms": 0.669,
+      "p95_ms": 0.847,
+      "min_ms": 0.629,
+      "max_ms": 0.855
+    },
+    "search_json": {
+      "path": "/search/transformers-en.json",
+      "bytes": 25040606,
+      "median_ms": 12.095,
+      "p95_ms": 15.058,
+      "min_ms": 11.607,
+      "max_ms": 15.12
+    },
+    "api_json": {
+      "path": "/api/transformers-en.json",
+      "bytes": 26638740,
+      "median_ms": 14.438,
+      "p95_ms": 16.595,
+      "min_ms": 13.256,
+      "max_ms": 21.784
+    },
+    "llms_txt": {
+      "path": "/docs/transformers/main/en/llms.txt",
+      "bytes": 164164,
+      "median_ms": 0.621,
+      "p95_ms": 0.722,
+      "min_ms": 0.579,
+      "max_ms": 1.14
+    },
+    "asset_js": {
+      "path": "/assets/site.js",
+      "bytes": 11944,
+      "median_ms": 0.6,
+      "p95_ms": 0.621,
+      "min_ms": 0.563,
+      "max_ms": 0.652
+    },
+    "asset_css": {
+      "path": "/assets/site.css",
+      "bytes": 22297,
+      "median_ms": 0.582,
+      "p95_ms": 0.632,
+      "min_ms": 0.548,
+      "max_ms": 0.646
+    }
+  },
+  "throughput": {
+    "requests": 1086,
+    "errors": 0,
+    "req_per_s": 233.11,
+    "bytes": 6455043721,
+    "mb_per_s": 1321.38,
+    "latency_median_ms": 8.06
+  }
+}

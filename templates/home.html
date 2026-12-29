@@ -1,0 +1,43 @@
+$[d := inject("generated/data/routes/index.json")]$[site := inject("generated/site/site.json")]$[assets := inject("generated/site/assets.json")]$[ui := d.ui]<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$[html_escape(d.title)] · Nift migration experiment</title>
+<meta name="description" content="$[attr_escape(d.description)]">
+<link rel="canonical" href="$[attr_escape(d.canonical)]">
+<meta name="generator" content="Nift">
+<link rel="icon" href="$[site.base]/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="$[assets.css_url]">
+</head>
+<body class="home-page variant-$[d.variant]">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header home-header">
+  <a class="brand" href="$[site.base]/"><span class="brand-mark">🤗</span><span class="brand-text"><strong>$[html_escape(site.title)]</strong><small>Nift migration experiment</small></span></a>
+  <div class="header-actions"><a class="search-open" href="$[site.base]/docs/transformers/main/en/">Browse documentation</a><button class="theme-toggle" type="button" aria-label="Toggle colour theme">Theme</button></div>
+</header>
+<main id="main" class="home-main">
+  <section class="home-hero">
+    <p class="eyebrow">Unofficial Nift v$[html_escape(site.nift_version)] migration experiment</p>
+    <h1>Hugging Face documentation.<br><em>Retained sources, millisecond edits.</em></h1>
+    <p class="lede">Five pinned Hugging Face documentation collections prepared from their Markdown sources and Python docstrings, published by Nift without the upstream SvelteKit render step.</p>
+    <p class="lede-small">$[d.total_pages] documentation pages across $[d.cards.size()] collections · $[d.total_symbols] documented API symbols. Independent experiment, not affiliated with or endorsed by Hugging Face.</p>
+  </section>
+  <section class="home-cards">
+    @for(c : d.cards){<article class="collection-card">
+      <header><h2><a href="$[attr_escape(c.href)]">$[html_escape(c.title)]</a></h2><p class="card-meta"><code>$[html_escape(c.repo)]</code> · $[html_escape(c.license)]</p></header>
+      <p class="card-stats"><strong>$[c.pages]</strong> pages · <strong>$[c.symbols]</strong> API symbols</p>
+      <nav class="card-links" aria-label="$[attr_escape(c.title)] languages">@for(l : c.languages){<a href="$[attr_escape(l.href)]">$[html_escape(l.label)]</a>}</nav>
+      <p class="card-pin">Pinned commit <code>$[html_escape(c.commit)]</code></p>
+    </article>}
+  </section>
+  <section class="home-note">
+    <h2>What this is</h2>
+    <p>The faithful migration preserves upstream Markdown sources, doc-builder autodoc extraction, documentation hierarchy, API signatures and anchors, tabs, callouts and search. A sibling agent-optimised repository explores a more compact architecture for AI agents maintaining documentation under human direction. All upstream repositories and the Nift binary are pinned; see each repository for full evidence and limitations.</p>
+  </section>
+</main>
+<footer class="site-footer home-footer"><p>$[html_escape(ui.disclaimer)]</p><p>Built with Nift v$[html_escape(site.nift_version)] · Upstream tooling: <a href="https://github.com/huggingface/doc-builder">huggingface/doc-builder</a> @ <code>$[html_escape(site.doc_builder_commit)]</code></p></footer>
+<script src="$[assets.js_url]" defer></script>
+<div hidden aria-hidden="true">@content</div>
+</body>
+</html>

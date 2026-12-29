@@ -1,0 +1,50 @@
+{
+  "label": "full-cold-w2-r3",
+  "cmd": [
+    "/root/bin/nift-4.24.0",
+    "build",
+    "--all"
+  ],
+  "cwd": "/root/projects/faithful",
+  "env": [
+    "NIFT_SKIP_PREPARE=1"
+  ],
+  "rc": 0,
+  "wall_s": 13.6013,
+  "log": "/root/projects/faithful/benchmarks/raw/full-cold-w2-r3.log",
+  "meminfo_before": {
+    "MemTotal": 32865076,
+    "MemAvailable": 32065708,
+    "Cached": 8038516,
+    "Dirty": 1600,
+    "Writeback": 0,
+    "SwapTotal": 507900,
+    "SwapFree": 507900
+  },
+  "meminfo_after": {
+    "MemTotal": 32865076,
+    "MemAvailable": 32067236,
+    "Cached": 8269488,
+    "Dirty": 146948,
+    "Writeback": 0,
+    "SwapTotal": 507900,
+    "SwapFree": 507900
+  },
+  "cgroup": "/sys/fs/cgroup/nhm-v424-full-cold-w2-r3-ca6a0ad6",
+  "user_s": 26.73,
+  "system_s": 0.32,
+  "max_rss_kib": 29108,
+  "minor_faults": 13531,
+  "major_faults": 0,
+  "fs_inputs": 0,
+  "fs_outputs": 462976,
+  "voluntary_ctx": 310,
+  "involuntary_ctx": 68,
+  "swaps": 0,
+  "cg_peak_current_mib": 257.76,
+  "cg_peak_anon_mib": 17.28,
+  "cg_peak_file_mib": 226.06,
+  "cg_peak_swap_mib": 0.0,
+  "cg_samples": 271,
+  "stdout_tail": "Documentation preparation already completed.\n\ud83d\udce6 1751 files built successfully\ntime taken: 13.570608 seconds\n"
+}
