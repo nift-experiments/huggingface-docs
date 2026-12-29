@@ -1,0 +1,20 @@
+{
+  "variant": "agent",
+  "all_caught": true,
+  "controls": {
+    "token_and_link_leak": {
+      "injected": {
+        "injected_token": "NIFTCMP",
+        "injected_link": "/docs/__negative_control__"
+      },
+      "caught": true,
+      "detail": {
+        "issues": [
+          "token/component leaks: {'NIFTCMP': 1}",
+          "broken internal links: 181",
+          "missing fragments: 137"
+        ]
+      }
+    }
+  }
+}

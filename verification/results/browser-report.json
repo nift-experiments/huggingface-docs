@@ -1,5 +1,5 @@
 {
-  "base": "http://127.0.0.1:18090",
+  "base": "http://127.0.0.1:18597",
   "checks": {
     "home": {
       "title": "Hugging Face documentation · Nift migration experiment",
@@ -54,6 +54,13 @@
       "apiStatus": 200,
       "pass": true
     },
+    "redirects_api": {
+      "redirectStatus": 301,
+      "redirectLocation": "/docs/hub/main/en/webhooks",
+      "apiPageStatus": 200,
+      "apiPageSymbols": 19,
+      "pass": true
+    },
     "mobile": {
       "toggleVisible": true,
       "sidebarOpen": true,
@@ -62,13 +69,15 @@
   },
   "errors": [],
   "failed_requests": [],
-  "screenshots": [
-    "/home/nick/Repositories/nift/huggingface-campaign/evidence/browser/faithful/home.png",
-    "/home/nick/Repositories/nift/huggingface-campaign/evidence/browser/faithful/guide.png",
-    "/home/nick/Repositories/nift/huggingface-campaign/evidence/browser/faithful/api.png"
-  ],
-  "started": "2026-12-29T05:48:51.099Z",
+  "screenshots": [],
+  "assets": {
+    "search_gzip": 149,
+    "search_json": 1,
+    "nav_json": 6
+  },
+  "started": "2026-12-29T11:08:14.924Z",
   "pageErrors": [],
-  "finished": "2026-12-29T05:48:55.301Z",
+  "finished": "2026-12-29T11:08:18.782Z",
+  "assets_pass": true,
   "pass": true
 }

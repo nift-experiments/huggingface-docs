@@ -212,3 +212,7 @@ html[data-theme="dark"] .highlight .c,html[data-theme="dark"] .highlight .c1,htm
 @media (max-width:860px){.page-shell{grid-template-columns:minmax(0,1fr)}.sidebar{position:fixed; left:0; top:var(--header-h); bottom:0; width:min(86vw,320px); z-index:60; transform:translateX(-105%); transition:transform .18s ease; box-shadow:10px 0 30px rgba(0,0,0,.2)}.sidebar.open{transform:translateX(0)}.nav-toggle{display:inline-flex}.content-column{padding:0 18px 30px}.header-actions .collections-menu,.header-actions .language-menu{display:none}.prose h1{font-size:1.65rem}.page-nav a{max-width:100%}.site-header{gap:8px}.brand-text small{display:none}}
 @media (max-width:520px){.header-actions .search-open kbd{display:none}.search-open{font-size:0; padding:6px 9px}.search-open::before{content:"Search"; font-size:12px}.brand-text strong{font-size:13px}.prose{font-size:15px}.copy-menu{float:none; margin:0 0 8px}}
 @media print{.site-header,.sidebar,.toc,.page-nav,.search-dialog,.copy-menu,.breadcrumbs{display:none!important}.page-shell{display:block}.content-column{padding:0}.content{display:block}}
+
+.prose a:not(.header-link), .docstring a:not(.doc-anchor):not(.source-link), .param-desc a{text-decoration:underline; text-underline-offset:2px}
+
+footer a, .site-footer a, .home-foot a, .foot a{text-decoration:underline; text-underline-offset:2px}

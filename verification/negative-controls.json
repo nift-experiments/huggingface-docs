@@ -1,0 +1,73 @@
+{
+  "variant": "agent",
+  "all_caught": true,
+  "controls": {
+    "missing_html": {
+      "injected": {
+        "removed": "docs/transformers/main/en/quicktour.html"
+      },
+      "caught": true,
+      "detail": {
+        "issues": [
+          "missing html: 1",
+          "broken internal links: 84",
+          "missing fragments: 137"
+        ]
+      }
+    },
+    "token_and_link_leak": {
+      "injected": {
+        "injected_token": "NIFTCMP",
+        "injected_link": "/docs/__negative_control__"
+      },
+      "caught": true,
+      "detail": {
+        "issues": [
+          "token/component leaks: {'NIFTCMP': 1}",
+          "broken internal links: 181",
+          "missing fragments: 137"
+        ]
+      }
+    },
+    "api_symbol_omission": {
+      "injected": {
+        "truncated": "/api/huggingface_hub-en/package_reference/authentication.json"
+      },
+      "caught": true,
+      "detail": {
+        "issue_count": 2,
+        "sample": [
+          "huggingface_hub-en: /api/huggingface_hub-en/package_reference/authentication.json symbol count 6 != 7",
+          "huggingface_hub-en: index symbol huggingface_hub.login missing from page payloads"
+        ]
+      }
+    },
+    "search_gzip_corruption": {
+      "injected": {
+        "corrupted": "diffusers-pt-0.json.gz"
+      },
+      "caught": true,
+      "detail": {
+        "issues": [
+          "search shard issues: 2",
+          "broken internal links: 81",
+          "missing fragments: 137"
+        ]
+      }
+    },
+    "redirect_target_missing": {
+      "injected": {
+        "redirect": "/docs/datasets/main/en/dataset_streaming",
+        "target": "/docs/__missing_redirect_target__"
+      },
+      "caught": true,
+      "detail": {
+        "issues": [
+          "redirect target issues: 1",
+          "broken internal links: 81",
+          "missing fragments: 137"
+        ]
+      }
+    }
+  }
+}

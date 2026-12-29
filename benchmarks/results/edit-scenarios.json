@@ -4,21 +4,21 @@
     "no_changes": {
       "label": "no_changes",
       "rc": 0,
-      "wall_s": 4.8488,
-      "user_s": 4.15,
-      "system_s": 0.68,
-      "max_rss_kib": 460436,
-      "cg_peak_anon_mib": 424.41,
-      "cg_peak_current_mib": 425.86,
-      "total_seconds": 4.644,
+      "wall_s": 0.4541,
+      "user_s": 0.33,
+      "system_s": 0.1,
+      "max_rss_kib": 43484,
+      "cg_peak_anon_mib": 39.8,
+      "cg_peak_current_mib": 40.39,
+      "total_seconds": 0.34,
       "prepare": {
         "pages_converted": 0,
         "extraction_seconds": 0.0,
-        "conversion_seconds": 0.426,
-        "nav_seconds": 0.294,
-        "context_seconds": 1.747,
+        "conversion_seconds": 0.0,
+        "nav_seconds": 0.0,
+        "context_seconds": 0.0,
         "search_record_seconds": 0.0,
-        "total_seconds": 2.879,
+        "total_seconds": 0.0,
         "pages_total": 1750,
         "search_updates": {},
         "tracked_changed": false,
@@ -29,11 +29,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 0.038,
+      "nift_build_seconds": 0.039,
       "nift_rebuilt": null,
       "nift_affected": null,
       "search": {
-        "seconds": 0.432,
+        "seconds": 0.035,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -45,130 +45,48 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617624,
+        "bytes": 34619302,
+        "gzip_bytes": 6323442,
         "changed_files": 0,
         "skipped": true
       },
       "exports": {
-        "pages": {
-          "seconds": 0.052,
-          "written": 0,
-          "checked": 1750,
-          "removed": 0
-        },
-        "llms": {
-          "seconds": 0.284,
-          "changed": 0,
-          "bytes": 45876951
-        },
-        "sitemap": {
-          "seconds": 0.015,
-          "urls": 1751,
-          "changed": false
-        },
-        "api": {
-          "seconds": 0.619,
-          "changed": 0,
-          "indexes": [
-            {
-              "collection": "transformers",
-              "language": "en",
-              "url": "/api/transformers-en.json",
-              "pages": 616,
-              "symbols": 7886
-            },
-            {
-              "collection": "hub",
-              "language": "en",
-              "url": "/api/hub-en.json",
-              "pages": 0,
-              "symbols": 0
-            },
-            {
-              "collection": "huggingface_hub",
-              "language": "en",
-              "url": "/api/huggingface_hub-en.json",
-              "pages": 23,
-              "symbols": 684
-            },
-            {
-              "collection": "diffusers",
-              "language": "en",
-              "url": "/api/diffusers-en.json",
-              "pages": 303,
-              "symbols": 2448
-            },
-            {
-              "collection": "diffusers",
-              "language": "ja",
-              "url": "/api/diffusers-ja.json",
-              "pages": 0,
-              "symbols": 0
-            },
-            {
-              "collection": "diffusers",
-              "language": "ko",
-              "url": "/api/diffusers-ko.json",
-              "pages": 1,
-              "symbols": 12
-            },
-            {
-              "collection": "diffusers",
-              "language": "pt",
-              "url": "/api/diffusers-pt.json",
-              "pages": 0,
-              "symbols": 0
-            },
-            {
-              "collection": "diffusers",
-              "language": "zh",
-              "url": "/api/diffusers-zh.json",
-              "pages": 1,
-              "symbols": 2
-            },
-            {
-              "collection": "datasets",
-              "language": "en",
-              "url": "/api/datasets-en.json",
-              "pages": 5,
-              "symbols": 478
-            }
-          ]
-        },
-        "seconds": 0.982
+        "seconds": 0.079,
+        "skipped": true
       },
-      "output_files": 3612,
-      "output_bytes": 384737832,
+      "output_files": 4689,
+      "output_bytes": 284709826,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
         "seconds": 0.012,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "Documentation preparation already completed.\n\u2713 1751 tracked files are up to date\ntime taken: 0.035549 seconds\n"
+      "nift_log_tail": "Documentation preparation already completed.\n\u2713 1751 tracked files are up to date\ntime taken: 0.036688 seconds\n"
     },
     "edit_one_guide": {
       "label": "edit_one_guide",
       "rc": 0,
-      "wall_s": 6.6734,
-      "user_s": 6.75,
-      "system_s": 0.79,
-      "max_rss_kib": 468092,
-      "cg_peak_anon_mib": 450.46,
-      "cg_peak_current_mib": 455.2,
-      "total_seconds": 6.47,
+      "wall_s": 2.6736,
+      "user_s": 1.77,
+      "system_s": 0.27,
+      "max_rss_kib": 279932,
+      "cg_peak_anon_mib": 244.12,
+      "cg_peak_current_mib": 260.59,
+      "total_seconds": 2.544,
       "prepare": {
         "pages_converted": 1,
-        "extraction_seconds": 1.491,
-        "conversion_seconds": 0.667,
-        "nav_seconds": 0.259,
-        "context_seconds": 1.774,
+        "extraction_seconds": 0.633,
+        "conversion_seconds": 0.322,
+        "nav_seconds": 0.007,
+        "context_seconds": 0.073,
         "search_record_seconds": 0.0,
-        "total_seconds": 4.605,
+        "total_seconds": 1.29,
         "pages_total": 1750,
         "search_updates": {
           "transformers-en": 1
@@ -183,11 +101,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 0.066,
+      "nift_build_seconds": 0.044,
       "nift_rebuilt": 1,
       "nift_affected": null,
       "search": {
-        "seconds": 0.477,
+        "seconds": 0.154,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -199,21 +117,30 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617662,
-        "changed_files": 2,
+        "bytes": 34619340,
+        "gzip_bytes": 6323461,
+        "changed_files": 3,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.07,
+          "seconds": 0.104,
           "written": 1,
           "checked": 1749,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.289,
+          "seconds": 0.211,
           "changed": 1,
-          "bytes": 45876990
+          "bytes": 45587102
         },
         "sitemap": {
           "seconds": 0.015,
@@ -221,7 +148,7 @@
           "changed": false
         },
         "api": {
-          "seconds": 0.617,
+          "seconds": 0.079,
           "changed": 0,
           "indexes": [
             {
@@ -289,40 +216,41 @@
             }
           ]
         },
-        "seconds": 1.004
+        "seconds": 0.478
       },
-      "output_files": 3612,
-      "output_bytes": 384737993,
+      "output_files": 4689,
+      "output_bytes": 284710006,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
         "seconds": 0.012,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/transformers/main/en/quicktour\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/quicktour.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.063925 seconds\n"
+      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/transformers/main/en/quicktour\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/quicktour.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.040638 seconds\n"
     },
     "edit_ten_guides": {
       "label": "edit_ten_guides",
       "rc": 0,
-      "wall_s": 7.2172,
-      "user_s": 8.52,
-      "system_s": 0.95,
-      "max_rss_kib": 460988,
-      "cg_peak_anon_mib": 392.03,
-      "cg_peak_current_mib": 417.37,
-      "total_seconds": 7.001,
+      "wall_s": 3.7349,
+      "user_s": 4.12,
+      "system_s": 0.47,
+      "max_rss_kib": 271592,
+      "cg_peak_anon_mib": 248.29,
+      "cg_peak_current_mib": 291.57,
+      "total_seconds": 3.589,
       "prepare": {
         "pages_converted": 10,
-        "extraction_seconds": 1.566,
-        "conversion_seconds": 0.842,
-        "nav_seconds": 0.293,
-        "context_seconds": 1.77,
+        "extraction_seconds": 0.675,
+        "conversion_seconds": 0.55,
+        "nav_seconds": 0.009,
+        "context_seconds": 0.211,
         "search_record_seconds": 0.0,
-        "total_seconds": 4.885,
+        "total_seconds": 1.697,
         "pages_total": 1750,
         "search_updates": {
           "transformers-en": 10
@@ -346,11 +274,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 0.114,
+      "nift_build_seconds": 0.05,
       "nift_rebuilt": 10,
       "nift_affected": null,
       "search": {
-        "seconds": 0.485,
+        "seconds": 0.61,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -362,29 +290,38 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34618004,
-        "changed_files": 2,
+        "bytes": 34619682,
+        "gzip_bytes": 6323576,
+        "changed_files": 11,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.254,
+          "seconds": 0.279,
           "written": 10,
           "checked": 1740,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.293,
+          "seconds": 0.214,
           "changed": 1,
-          "bytes": 45877341
+          "bytes": 45587453
         },
         "sitemap": {
-          "seconds": 0.015,
+          "seconds": 0.014,
           "urls": 1751,
           "changed": false
         },
         "api": {
-          "seconds": 0.621,
+          "seconds": 0.08,
           "changed": 0,
           "indexes": [
             {
@@ -452,21 +389,22 @@
             }
           ]
         },
-        "seconds": 1.195
+        "seconds": 0.656
       },
-      "output_files": 3612,
-      "output_bytes": 384739442,
+      "output_files": 4689,
+      "output_bytes": 284711627,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
         "seconds": 0.012,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "ilicon\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/apple_silicon.json\nbuilt docs/transformers/main/en/assisted_decoding\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/assisted_decoding.json\nbuilt docs/transformers/main/en/attention_interface\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/attention_interface.json\nbuilt docs/transformers/main/en/auto_docstring\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/auto_docstring.json\n\ud83d\udce6 10 files rebuilt successfully\ntime taken: 0.110122 seconds\n",
+      "nift_log_tail": "ilicon\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/apple_silicon.json\nbuilt docs/transformers/main/en/assisted_decoding\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/assisted_decoding.json\nbuilt docs/transformers/main/en/attention_interface\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/attention_interface.json\nbuilt docs/transformers/main/en/auto_docstring\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/auto_docstring.json\n\ud83d\udce6 10 files rebuilt successfully\ntime taken: 0.046687 seconds\n",
       "files": [
         "upstream/transformers/docs/source/en/accelerate.md",
         "upstream/transformers/docs/source/en/add_audio_processing_components.md",
@@ -483,21 +421,21 @@
     "modify_one_docstring": {
       "label": "modify_one_docstring",
       "rc": 0,
-      "wall_s": 7.2729,
-      "user_s": 6.49,
-      "system_s": 0.78,
-      "max_rss_kib": 461388,
-      "cg_peak_anon_mib": 401.32,
-      "cg_peak_current_mib": 404.82,
-      "total_seconds": 7.062,
+      "wall_s": 2.5749,
+      "user_s": 1.67,
+      "system_s": 0.21,
+      "max_rss_kib": 74268,
+      "cg_peak_anon_mib": 139.05,
+      "cg_peak_current_mib": 144.56,
+      "total_seconds": 2.438,
       "prepare": {
         "pages_converted": 2,
-        "extraction_seconds": 0.655,
-        "conversion_seconds": 2.094,
-        "nav_seconds": 0.294,
-        "context_seconds": 1.771,
+        "extraction_seconds": 0.683,
+        "conversion_seconds": 0.572,
+        "nav_seconds": 0.007,
+        "context_seconds": 0.045,
         "search_record_seconds": 0.0,
-        "total_seconds": 5.227,
+        "total_seconds": 1.477,
         "pages_total": 1750,
         "search_updates": {
           "huggingface_hub-en": 1
@@ -513,11 +451,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 0.041,
+      "nift_build_seconds": 0.046,
       "nift_rebuilt": 2,
       "nift_affected": null,
       "search": {
-        "seconds": 0.439,
+        "seconds": 0.037,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -529,21 +467,30 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617669,
-        "changed_files": 2,
+        "bytes": 34619347,
+        "gzip_bytes": 6323470,
+        "changed_files": 3,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.102,
+          "seconds": 0.135,
           "written": 2,
           "checked": 1748,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.287,
+          "seconds": 0.015,
           "changed": 1,
-          "bytes": 45876997
+          "bytes": 45587109
         },
         "sitemap": {
           "seconds": 0.015,
@@ -551,7 +498,7 @@
           "changed": false
         },
         "api": {
-          "seconds": 0.62,
+          "seconds": 0.078,
           "changed": 1,
           "indexes": [
             {
@@ -619,41 +566,42 @@
             }
           ]
         },
-        "seconds": 1.036
+        "seconds": 0.31
       },
-      "output_files": 3612,
-      "output_bytes": 384738021,
+      "output_files": 4689,
+      "output_bytes": 284710614,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
         "seconds": 0.012,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/huggingface_hub/main/en/package_reference/cache\n    \u21b3 dependency changed: generated/data/routes/docs/huggingface_hub/main/en/package_reference/cache.json\nbuilt docs/huggingface_hub/main/en/package_reference/file_download\n    \u21b3 dependency changed: generated/data/routes/docs/huggingface_hub/main/en/package_reference/file_download.json\n\ud83d\udce6 2 files rebuilt successfully\ntime taken: 0.038597 seconds\n",
+      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/huggingface_hub/main/en/package_reference/cache\n    \u21b3 dependency changed: generated/data/routes/docs/huggingface_hub/main/en/package_reference/cache.json\nbuilt docs/huggingface_hub/main/en/package_reference/file_download\n    \u21b3 dependency changed: generated/data/routes/docs/huggingface_hub/main/en/package_reference/file_download.json\n\ud83d\udce6 2 files rebuilt successfully\ntime taken: 0.043057 seconds\n",
       "verified_marker_in_html": true
     },
     "add_api_symbol": {
       "label": "add_api_symbol",
       "rc": 0,
-      "wall_s": 6.5658,
-      "user_s": 5.77,
-      "system_s": 0.76,
-      "max_rss_kib": 464860,
-      "cg_peak_anon_mib": 410.25,
-      "cg_peak_current_mib": 413.82,
-      "total_seconds": 6.354,
+      "wall_s": 2.4725,
+      "user_s": 1.49,
+      "system_s": 0.17,
+      "max_rss_kib": 91848,
+      "cg_peak_anon_mib": 127.92,
+      "cg_peak_current_mib": 133.05,
+      "total_seconds": 2.333,
       "prepare": {
         "pages_converted": 1,
-        "extraction_seconds": 0.763,
-        "conversion_seconds": 1.321,
-        "nav_seconds": 0.257,
-        "context_seconds": 1.746,
+        "extraction_seconds": 0.783,
+        "conversion_seconds": 0.386,
+        "nav_seconds": 0.007,
+        "context_seconds": 0.043,
         "search_record_seconds": 0.0,
-        "total_seconds": 4.504,
+        "total_seconds": 1.393,
         "pages_total": 1750,
         "search_updates": {
           "huggingface_hub-en": 1
@@ -668,11 +616,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 0.052,
+      "nift_build_seconds": 0.037,
       "nift_rebuilt": 2,
       "nift_affected": null,
       "search": {
-        "seconds": 0.45,
+        "seconds": 0.037,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -684,30 +632,39 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617941,
-        "changed_files": 2,
+        "bytes": 34619619,
+        "gzip_bytes": 6323509,
+        "changed_files": 3,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.08,
+          "seconds": 0.113,
           "written": 1,
           "checked": 1749,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.298,
+          "seconds": 0.015,
           "changed": 1,
-          "bytes": 45877463
+          "bytes": 45587575
         },
         "sitemap": {
-          "seconds": 0.016,
+          "seconds": 0.014,
           "urls": 1751,
           "changed": false
         },
         "api": {
-          "seconds": 0.627,
-          "changed": 2,
+          "seconds": 0.078,
+          "changed": 3,
           "indexes": [
             {
               "collection": "transformers",
@@ -774,42 +731,43 @@
             }
           ]
         },
-        "seconds": 1.033
+        "seconds": 0.287
       },
-      "output_files": 3612,
-      "output_bytes": 384741644,
+      "output_files": 4689,
+      "output_bytes": 284714269,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
         "seconds": 0.012,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/huggingface_hub/main/en/package_reference/cache\n    \u21b3 dependency changed: generated/data/routes/docs/huggingface_hub/main/en/package_reference/cache.json\nbuilt index\n    \u21b3 dependency changed: generated/data/routes/index.json\n\ud83d\udce6 2 files rebuilt successfully\ntime taken: 0.049094 seconds\n",
-      "symbol_present_in_api": false,
+      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/huggingface_hub/main/en/package_reference/cache\n    \u21b3 dependency changed: generated/data/routes/docs/huggingface_hub/main/en/package_reference/cache.json\nbuilt index\n    \u21b3 dependency changed: generated/data/routes/index.json\n\ud83d\udce6 2 files rebuilt successfully\ntime taken: 0.034903 seconds\n",
+      "symbol_present_in_api": true,
       "symbol_present_in_html": true
     },
     "remove_api_symbol": {
       "label": "remove_api_symbol",
       "rc": 0,
-      "wall_s": 6.5672,
-      "user_s": 5.78,
-      "system_s": 0.77,
-      "max_rss_kib": 464844,
-      "cg_peak_anon_mib": 399.98,
-      "cg_peak_current_mib": 403.84,
-      "total_seconds": 6.373,
+      "wall_s": 2.4709,
+      "user_s": 1.47,
+      "system_s": 0.19,
+      "max_rss_kib": 91908,
+      "cg_peak_anon_mib": 127.5,
+      "cg_peak_current_mib": 134.97,
+      "total_seconds": 2.33,
       "prepare": {
         "pages_converted": 1,
-        "extraction_seconds": 0.758,
-        "conversion_seconds": 1.316,
-        "nav_seconds": 0.261,
-        "context_seconds": 1.777,
+        "extraction_seconds": 0.781,
+        "conversion_seconds": 0.382,
+        "nav_seconds": 0.007,
+        "context_seconds": 0.042,
         "search_record_seconds": 0.0,
-        "total_seconds": 4.529,
+        "total_seconds": 1.385,
         "pages_total": 1750,
         "search_updates": {
           "huggingface_hub-en": 1
@@ -824,11 +782,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 0.047,
+      "nift_build_seconds": 0.04,
       "nift_rebuilt": 2,
       "nift_affected": null,
       "search": {
-        "seconds": 0.448,
+        "seconds": 0.035,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -840,30 +798,39 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617624,
-        "changed_files": 2,
+        "bytes": 34619302,
+        "gzip_bytes": 6323442,
+        "changed_files": 1,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.079,
+          "seconds": 0.114,
           "written": 1,
           "checked": 1749,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.293,
+          "seconds": 0.015,
           "changed": 1,
-          "bytes": 45876951
+          "bytes": 45587063
         },
         "sitemap": {
-          "seconds": 0.016,
+          "seconds": 0.014,
           "urls": 1751,
           "changed": false
         },
         "api": {
-          "seconds": 0.628,
-          "changed": 2,
+          "seconds": 0.079,
+          "changed": 3,
           "indexes": [
             {
               "collection": "transformers",
@@ -930,41 +897,42 @@
             }
           ]
         },
-        "seconds": 1.028
+        "seconds": 0.29
       },
-      "output_files": 3612,
-      "output_bytes": 384737832,
+      "output_files": 4689,
+      "output_bytes": 284710781,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
-        "seconds": 0.012,
+        "seconds": 0.011,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/huggingface_hub/main/en/package_reference/cache\n    \u21b3 dependency changed: generated/data/routes/docs/huggingface_hub/main/en/package_reference/cache.json\nbuilt index\n    \u21b3 dependency changed: generated/data/routes/index.json\n\ud83d\udce6 2 files rebuilt successfully\ntime taken: 0.044481 seconds\n",
+      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/huggingface_hub/main/en/package_reference/cache\n    \u21b3 dependency changed: generated/data/routes/docs/huggingface_hub/main/en/package_reference/cache.json\nbuilt index\n    \u21b3 dependency changed: generated/data/routes/index.json\n\ud83d\udce6 2 files rebuilt successfully\ntime taken: 0.037218 seconds\n",
       "symbol_absent_in_api": true
     },
     "add_documentation_page": {
       "label": "add_documentation_page",
       "rc": 0,
-      "wall_s": 9.6025,
-      "user_s": 33.56,
-      "system_s": 1.37,
-      "max_rss_kib": 464160,
-      "cg_peak_anon_mib": 434.7,
-      "cg_peak_current_mib": 510.36,
-      "total_seconds": 9.425,
+      "wall_s": 2.3225,
+      "user_s": 1.88,
+      "system_s": 0.27,
+      "max_rss_kib": 279436,
+      "cg_peak_anon_mib": 251.42,
+      "cg_peak_current_mib": 268.15,
+      "total_seconds": 2.176,
       "prepare": {
         "pages_converted": 1,
-        "extraction_seconds": 1.019,
-        "conversion_seconds": 0.524,
-        "nav_seconds": 0.262,
-        "context_seconds": 1.781,
+        "extraction_seconds": 0.161,
+        "conversion_seconds": 0.212,
+        "nav_seconds": 0.12,
+        "context_seconds": 0.089,
         "search_record_seconds": 0.0,
-        "total_seconds": 4.004,
+        "total_seconds": 0.827,
         "pages_total": 1751,
         "search_updates": {
           "transformers-en": 1
@@ -979,11 +947,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 3.605,
-      "nift_rebuilt": 822,
-      "nift_affected": 821,
+      "nift_build_seconds": 0.043,
+      "nift_rebuilt": 3,
+      "nift_affected": null,
       "search": {
-        "seconds": 0.481,
+        "seconds": 0.179,
         "counts": {
           "transformers-en": 821,
           "hub-en": 286,
@@ -995,29 +963,38 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617823,
-        "changed_files": 2,
+        "bytes": 34619501,
+        "gzip_bytes": 6323507,
+        "changed_files": 3,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.054,
+          "seconds": 0.088,
           "written": 1,
           "checked": 1750,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.3,
+          "seconds": 0.209,
           "changed": 3,
-          "bytes": 45877171
+          "bytes": 45587283
         },
         "sitemap": {
-          "seconds": 0.016,
+          "seconds": 0.015,
           "urls": 1752,
           "changed": true
         },
         "api": {
-          "seconds": 0.633,
+          "seconds": 0.079,
           "changed": 0,
           "indexes": [
             {
@@ -1085,13 +1062,13 @@
             }
           ]
         },
-        "seconds": 1.014
+        "seconds": 0.461
       },
-      "output_files": 3614,
-      "output_bytes": 384931417,
+      "output_files": 4691,
+      "output_bytes": 284717563,
       "html_pages": 1752,
       "prune": {
-        "seconds": 0.087,
+        "seconds": 0.09,
         "removed": 0
       },
       "assets": {
@@ -1099,27 +1076,27 @@
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "n/reference/environment_variables.json \u2192 1 file\n  \u21b3 dependency changed: generated/data/routes/index.json \u2192 1 file\n  \u21b3 dependency changed: generated/nav/transformers-en.json \u2192 820 files\n  \u21b3 generated output is missing \u2192 1 file\n  \u21b3 page build metadata is missing \u2192 1 file\naffected files: docs/transformers/main/en/accelerate, docs/transformers/main/en/add_audio_processing_components, docs/transformers/main/en/add_new_model, docs/transformers/main/en/add_new_pipeline, docs/transformers/main/en/add_vision_processing_components  +817 more\n\ud83d\udce6 822 files rebuilt successfully\ntime taken: 3.599437 seconds\n",
+      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/transformers/main/en/benchmark_temp_page\n    \u21b3 generated output is missing\n    \u21b3 page build metadata is missing\nbuilt docs/transformers/main/en/reference/environment_variables\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/reference/environment_variables.json\nbuilt index\n    \u21b3 dependency changed: generated/data/routes/index.json\n\ud83d\udce6 3 files rebuilt successfully\ntime taken: 0.039646 seconds\n",
       "page_created": true
     },
     "delete_documentation_page": {
       "label": "delete_documentation_page",
       "rc": 0,
-      "wall_s": 9.8558,
-      "user_s": 33.62,
-      "system_s": 1.55,
-      "max_rss_kib": 516932,
-      "cg_peak_anon_mib": 486.6,
-      "cg_peak_current_mib": 515.95,
-      "total_seconds": 9.637,
+      "wall_s": 1.9161,
+      "user_s": 1.51,
+      "system_s": 0.26,
+      "max_rss_kib": 270624,
+      "cg_peak_anon_mib": 237.54,
+      "cg_peak_current_mib": 248.39,
+      "total_seconds": 1.803,
       "prepare": {
         "pages_converted": 0,
-        "extraction_seconds": 1.006,
-        "conversion_seconds": 0.765,
-        "nav_seconds": 0.293,
-        "context_seconds": 1.748,
+        "extraction_seconds": 0.147,
+        "conversion_seconds": 0.064,
+        "nav_seconds": 0.119,
+        "context_seconds": 0.085,
         "search_record_seconds": 0.0,
-        "total_seconds": 4.228,
+        "total_seconds": 0.66,
         "pages_total": 1750,
         "search_updates": {},
         "tracked_changed": true,
@@ -1132,11 +1109,11 @@
         ],
         "removed_pages_count": 1
       },
-      "nift_build_seconds": 3.595,
-      "nift_rebuilt": 821,
-      "nift_affected": 820,
+      "nift_build_seconds": 0.044,
+      "nift_rebuilt": 2,
+      "nift_affected": null,
       "search": {
-        "seconds": 0.495,
+        "seconds": 0.034,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -1148,21 +1125,30 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617624,
-        "changed_files": 2,
+        "bytes": 34619302,
+        "gzip_bytes": 6323442,
+        "changed_files": 1,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.052,
+          "seconds": 0.017,
           "written": 0,
           "checked": 1750,
           "removed": 1
         },
         "llms": {
-          "seconds": 0.297,
+          "seconds": 0.213,
           "changed": 3,
-          "bytes": 45876951
+          "bytes": 45587063
         },
         "sitemap": {
           "seconds": 0.016,
@@ -1170,7 +1156,7 @@
           "changed": true
         },
         "api": {
-          "seconds": 0.625,
+          "seconds": 0.079,
           "changed": 0,
           "indexes": [
             {
@@ -1238,41 +1224,41 @@
             }
           ]
         },
-        "seconds": 1.001
+        "seconds": 0.397
       },
-      "output_files": 3612,
-      "output_bytes": 384737832,
+      "output_files": 4689,
+      "output_bytes": 284710846,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
+        "seconds": 0.088,
         "removed": 1
       },
       "assets": {
-        "seconds": 0.012,
+        "seconds": 0.011,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "ebuild causes:\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/reference/environment_variables.json \u2192 1 file\n  \u21b3 dependency changed: generated/data/routes/index.json \u2192 1 file\n  \u21b3 dependency changed: generated/nav/transformers-en.json \u2192 820 files\naffected files: docs/transformers/main/en/accelerate, docs/transformers/main/en/add_audio_processing_components, docs/transformers/main/en/add_new_model, docs/transformers/main/en/add_new_pipeline, docs/transformers/main/en/add_vision_processing_components  +816 more\n\ud83d\udce6 821 files rebuilt successfully\ntime taken: 3.590268 seconds\n",
+      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/transformers/main/en/reference/environment_variables\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/reference/environment_variables.json\nbuilt index\n    \u21b3 dependency changed: generated/data/routes/index.json\n\ud83d\udce6 2 files rebuilt successfully\ntime taken: 0.041458 seconds\n",
       "page_removed": true
     },
     "edit_shared_template": {
       "label": "edit_shared_template",
       "rc": 0,
-      "wall_s": 9.8951,
-      "user_s": 42.86,
-      "system_s": 1.76,
-      "max_rss_kib": 460304,
-      "cg_peak_anon_mib": 447.03,
-      "cg_peak_current_mib": 553.3,
-      "total_seconds": 9.688,
+      "wall_s": 1.0109,
+      "user_s": 3.72,
+      "system_s": 0.89,
+      "max_rss_kib": 43552,
+      "cg_peak_anon_mib": 39.79,
+      "cg_peak_current_mib": 169.52,
+      "total_seconds": 0.897,
       "prepare": {
         "pages_converted": 0,
         "extraction_seconds": 0.0,
-        "conversion_seconds": 0.421,
-        "nav_seconds": 0.294,
-        "context_seconds": 1.743,
+        "conversion_seconds": 0.0,
+        "nav_seconds": 0.0,
+        "context_seconds": 0.0,
         "search_record_seconds": 0.0,
-        "total_seconds": 2.866,
+        "total_seconds": 0.0,
         "pages_total": 1750,
         "search_updates": {},
         "tracked_changed": false,
@@ -1283,11 +1269,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 5.071,
+      "nift_build_seconds": 0.597,
       "nift_rebuilt": 1750,
       "nift_affected": 1749,
       "search": {
-        "seconds": 0.45,
+        "seconds": 0.035,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -1299,130 +1285,48 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617624,
+        "bytes": 34619302,
+        "gzip_bytes": 6323442,
         "changed_files": 0,
         "skipped": true
       },
       "exports": {
-        "pages": {
-          "seconds": 0.052,
-          "written": 0,
-          "checked": 1750,
-          "removed": 0
-        },
-        "llms": {
-          "seconds": 0.291,
-          "changed": 0,
-          "bytes": 45876951
-        },
-        "sitemap": {
-          "seconds": 0.015,
-          "urls": 1751,
-          "changed": false
-        },
-        "api": {
-          "seconds": 0.618,
-          "changed": 0,
-          "indexes": [
-            {
-              "collection": "transformers",
-              "language": "en",
-              "url": "/api/transformers-en.json",
-              "pages": 616,
-              "symbols": 7886
-            },
-            {
-              "collection": "hub",
-              "language": "en",
-              "url": "/api/hub-en.json",
-              "pages": 0,
-              "symbols": 0
-            },
-            {
-              "collection": "huggingface_hub",
-              "language": "en",
-              "url": "/api/huggingface_hub-en.json",
-              "pages": 23,
-              "symbols": 684
-            },
-            {
-              "collection": "diffusers",
-              "language": "en",
-              "url": "/api/diffusers-en.json",
-              "pages": 303,
-              "symbols": 2448
-            },
-            {
-              "collection": "diffusers",
-              "language": "ja",
-              "url": "/api/diffusers-ja.json",
-              "pages": 0,
-              "symbols": 0
-            },
-            {
-              "collection": "diffusers",
-              "language": "ko",
-              "url": "/api/diffusers-ko.json",
-              "pages": 1,
-              "symbols": 12
-            },
-            {
-              "collection": "diffusers",
-              "language": "pt",
-              "url": "/api/diffusers-pt.json",
-              "pages": 0,
-              "symbols": 0
-            },
-            {
-              "collection": "diffusers",
-              "language": "zh",
-              "url": "/api/diffusers-zh.json",
-              "pages": 1,
-              "symbols": 2
-            },
-            {
-              "collection": "datasets",
-              "language": "en",
-              "url": "/api/datasets-en.json",
-              "pages": 5,
-              "symbols": 478
-            }
-          ]
-        },
-        "seconds": 0.988
+        "seconds": 0.079,
+        "skipped": true
       },
-      "output_files": 3612,
-      "output_bytes": 384792082,
+      "output_files": 4689,
+      "output_bytes": 284765096,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
-        "seconds": 0.012,
+        "seconds": 0.011,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "Documentation preparation already completed.\nrebuild causes:\n  \u21b3 dependency changed: templates/page.html \u2192 1750 files\naffected files: docs/datasets/main/en/about_arrow, docs/datasets/main/en/about_cache, docs/datasets/main/en/about_dataset_features, docs/datasets/main/en/about_dataset_load, docs/datasets/main/en/about_map_batch  +1745 more\n\ud83d\udce6 1750 files rebuilt successfully\ntime taken: 5.065084 seconds\n"
+      "nift_log_tail": "Documentation preparation already completed.\nrebuild causes:\n  \u21b3 dependency changed: templates/page.html \u2192 1750 files\naffected files: docs/datasets/main/en/about_arrow, docs/datasets/main/en/about_cache, docs/datasets/main/en/about_dataset_features, docs/datasets/main/en/about_dataset_load, docs/datasets/main/en/about_map_batch  +1745 more\n\ud83d\udce6 1750 files rebuilt successfully\ntime taken: 0.592732 seconds\n"
     },
     "edit_navigation": {
       "label": "edit_navigation",
       "rc": 0,
-      "wall_s": 8.3929,
-      "user_s": 31.41,
-      "system_s": 1.24,
-      "max_rss_kib": 460580,
-      "cg_peak_anon_mib": 428.13,
-      "cg_peak_current_mib": 457.5,
-      "total_seconds": 8.209,
+      "wall_s": 1.566,
+      "user_s": 1.33,
+      "system_s": 0.24,
+      "max_rss_kib": 270820,
+      "cg_peak_anon_mib": 238.14,
+      "cg_peak_current_mib": 245.19,
+      "total_seconds": 1.463,
       "prepare": {
         "pages_converted": 0,
         "extraction_seconds": 0.0,
-        "conversion_seconds": 0.421,
-        "nav_seconds": 0.295,
-        "context_seconds": 1.75,
+        "conversion_seconds": 0.064,
+        "nav_seconds": 0.12,
+        "context_seconds": 0.041,
         "search_record_seconds": 0.0,
-        "total_seconds": 2.876,
+        "total_seconds": 0.479,
         "pages_total": 1750,
         "search_updates": {},
         "tracked_changed": false,
@@ -1433,11 +1337,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 3.566,
-      "nift_rebuilt": 820,
-      "nift_affected": 819,
+      "nift_build_seconds": 0.04,
+      "nift_rebuilt": 2,
+      "nift_affected": null,
       "search": {
-        "seconds": 0.453,
+        "seconds": 0.034,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -1449,29 +1353,38 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617624,
+        "bytes": 34619302,
+        "gzip_bytes": 6323442,
         "changed_files": 0,
         "skipped": true
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.052,
+          "seconds": 0.017,
           "written": 0,
           "checked": 1750,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.297,
+          "seconds": 0.21,
           "changed": 0,
-          "bytes": 45876951
+          "bytes": 45587063
         },
         "sitemap": {
-          "seconds": 0.015,
+          "seconds": 0.016,
           "urls": 1751,
           "changed": false
         },
         "api": {
-          "seconds": 0.626,
+          "seconds": 0.013,
           "changed": 0,
           "indexes": [
             {
@@ -1537,42 +1450,44 @@
               "pages": 5,
               "symbols": 478
             }
-          ]
+          ],
+          "skipped": true
         },
-        "seconds": 1.001
+        "seconds": 0.329
       },
-      "output_files": 3612,
-      "output_bytes": 384749340,
+      "output_files": 4689,
+      "output_bytes": 284710902,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.087,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
         "seconds": 0.012,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "auses:\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/installation.json \u2192 1 file\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/models.json \u2192 1 file\n  \u21b3 dependency changed: generated/nav/transformers-en.json \u2192 820 files\naffected files: docs/transformers/main/en/accelerate, docs/transformers/main/en/add_audio_processing_components, docs/transformers/main/en/add_new_model, docs/transformers/main/en/add_new_pipeline, docs/transformers/main/en/add_vision_processing_components  +815 more\n\ud83d\udce6 820 files rebuilt successfully\ntime taken: 3.560642 seconds\n"
+      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/transformers/main/en/installation\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/installation.json\nbuilt docs/transformers/main/en/models\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/models.json\n\ud83d\udce6 2 files rebuilt successfully\ntime taken: 0.036775 seconds\n"
     },
     "update_one_translation": {
       "label": "update_one_translation",
       "rc": 0,
-      "wall_s": 6.7104,
-      "user_s": 6.79,
-      "system_s": 0.81,
-      "max_rss_kib": 464928,
-      "cg_peak_anon_mib": 419.9,
-      "cg_peak_current_mib": 421.75,
-      "total_seconds": 6.514,
+      "wall_s": 2.5731,
+      "user_s": 1.37,
+      "system_s": 0.18,
+      "max_rss_kib": 90248,
+      "cg_peak_anon_mib": 82.32,
+      "cg_peak_current_mib": 85.77,
+      "total_seconds": 2.427,
       "prepare": {
         "pages_converted": 1,
-        "extraction_seconds": 1.685,
-        "conversion_seconds": 0.598,
-        "nav_seconds": 0.258,
-        "context_seconds": 1.748,
+        "extraction_seconds": 0.984,
+        "conversion_seconds": 0.296,
+        "nav_seconds": 0.007,
+        "context_seconds": 0.042,
         "search_record_seconds": 0.0,
-        "total_seconds": 4.701,
+        "total_seconds": 1.499,
         "pages_total": 1750,
         "search_updates": {
           "diffusers-ja": 1
@@ -1587,11 +1502,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 0.042,
+      "nift_build_seconds": 0.045,
       "nift_rebuilt": 1,
       "nift_affected": null,
       "search": {
-        "seconds": 0.442,
+        "seconds": 0.036,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -1603,29 +1518,38 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34617670,
-        "changed_files": 2,
+        "bytes": 34619348,
+        "gzip_bytes": 6323474,
+        "changed_files": 3,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 0.07,
+          "seconds": 0.103,
           "written": 1,
           "checked": 1749,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.29,
+          "seconds": 0.007,
           "changed": 1,
-          "bytes": 45876998
+          "bytes": 45587110
         },
         "sitemap": {
-          "seconds": 0.015,
+          "seconds": 0.014,
           "urls": 1751,
           "changed": false
         },
         "api": {
-          "seconds": 0.623,
+          "seconds": 0.076,
           "changed": 0,
           "indexes": [
             {
@@ -1693,45 +1617,49 @@
             }
           ]
         },
-        "seconds": 1.01
+        "seconds": 0.269
       },
-      "output_files": 3612,
-      "output_bytes": 384738025,
+      "output_files": 4689,
+      "output_bytes": 284711071,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.086,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
         "seconds": 0.012,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/diffusers/main/ja/quicktour\n    \u21b3 dependency changed: generated/data/routes/docs/diffusers/main/ja/quicktour.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.039446 seconds\n"
+      "nift_log_tail": "Documentation preparation already completed.\nbuilt docs/diffusers/main/ja/quicktour\n    \u21b3 dependency changed: generated/data/routes/docs/diffusers/main/ja/quicktour.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.042372 seconds\n"
     },
     "change_shared_component": {
       "label": "change_shared_component",
       "rc": 0,
-      "wall_s": 242.5098,
-      "user_s": 1371.15,
-      "system_s": 3.5,
-      "max_rss_kib": 349192,
-      "cg_peak_anon_mib": 560.59,
-      "cg_peak_current_mib": 938.0,
-      "total_seconds": 242.329,
+      "wall_s": 62.8817,
+      "user_s": 433.04,
+      "system_s": 3.31,
+      "max_rss_kib": 276468,
+      "cg_peak_anon_mib": 543.35,
+      "cg_peak_current_mib": 968.43,
+      "total_seconds": 62.749,
       "prepare": {
         "pages_converted": 1750,
         "extraction_seconds": 0.0,
-        "conversion_seconds": 177.722,
-        "nav_seconds": 0.26,
-        "context_seconds": 2.914,
+        "conversion_seconds": 46.641,
+        "nav_seconds": 0.007,
+        "context_seconds": 2.369,
         "search_record_seconds": 0.0,
-        "total_seconds": 181.306,
+        "total_seconds": 49.166,
         "pages_total": 1750,
         "search_updates": {
-          "transformers-en": 2,
-          "huggingface_hub-en": 7,
-          "datasets-en": 1
+          "transformers-en": 612,
+          "huggingface_hub-en": 22,
+          "diffusers-en": 296,
+          "diffusers-ko": 1,
+          "diffusers-zh": 1,
+          "datasets-en": 5
         },
         "tracked_changed": false,
         "new_pages": [],
@@ -1772,11 +1700,11 @@
         "removed_pages": [],
         "removed_pages_count": 0
       },
-      "nift_build_seconds": 5.104,
+      "nift_build_seconds": 0.618,
       "nift_rebuilt": 1750,
       "nift_affected": 1749,
       "search": {
-        "seconds": 0.492,
+        "seconds": 1.253,
         "counts": {
           "transformers-en": 820,
           "hub-en": 286,
@@ -1788,29 +1716,38 @@
           "diffusers-zh": 55,
           "datasets-en": 63
         },
-        "bytes": 34473453,
-        "changed_files": 4,
+        "bytes": 34617632,
+        "gzip_bytes": 6307658,
+        "changed_files": 61,
         "skipped": false
       },
       "exports": {
+        "redirects": {
+          "count": 87,
+          "paths": [
+            "redirects.json",
+            "_redirects"
+          ],
+          "dropped": 1
+        },
         "pages": {
-          "seconds": 54.092,
+          "seconds": 10.174,
           "written": 1750,
           "checked": 0,
           "removed": 0
         },
         "llms": {
-          "seconds": 0.355,
-          "changed": 9,
-          "bytes": 47968639
+          "seconds": 0.321,
+          "changed": 6,
+          "bytes": 45606622
         },
         "sitemap": {
-          "seconds": 0.017,
+          "seconds": 0.013,
           "urls": 1751,
           "changed": false
         },
         "api": {
-          "seconds": 0.668,
+          "seconds": 0.546,
           "changed": 0,
           "indexes": [
             {
@@ -1878,21 +1815,189 @@
             }
           ]
         },
-        "seconds": 55.144
+        "seconds": 11.124
       },
-      "output_files": 3614,
-      "output_bytes": 391160526,
+      "output_files": 4689,
+      "output_bytes": 284833186,
       "html_pages": 1751,
       "prune": {
-        "seconds": 0.087,
-        "removed": 0
+        "seconds": 0.0,
+        "removed": 0,
+        "skipped": true
       },
       "assets": {
         "seconds": 0.012,
         "copied": 0,
         "bytes": 247146
       },
-      "nift_log_tail": "1 file\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/troubleshooting.json \u2192 1 file\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/video_processors.json \u2192 1 file\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/weightconverter.json \u2192 1 file\naffected files: docs/datasets/main/en/about_arrow, docs/datasets/main/en/about_cache, docs/datasets/main/en/about_dataset_features, docs/datasets/main/en/about_dataset_load, docs/datasets/main/en/about_map_batch  +1745 more\n\ud83d\udce6 1750 files rebuilt successfully\ntime taken: 5.09774 seconds\n"
+      "nift_log_tail": " file\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/troubleshooting.json \u2192 1 file\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/video_processors.json \u2192 1 file\n  \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/weightconverter.json \u2192 1 file\naffected files: docs/datasets/main/en/about_arrow, docs/datasets/main/en/about_cache, docs/datasets/main/en/about_dataset_features, docs/datasets/main/en/about_dataset_load, docs/datasets/main/en/about_map_batch  +1745 more\n\ud83d\udce6 1750 files rebuilt successfully\ntime taken: 0.612506 seconds\n"
     }
+  },
+  "equivalence": {
+    "project": "huggingface-docs",
+    "incremental": {
+      "label": "hf-eq-incremental",
+      "cmd": [
+        "/root/projects/faithful/.venv/bin/python",
+        "/root/projects/faithful/scripts/build.py"
+      ],
+      "cwd": "/root/projects/faithful",
+      "env": [
+        "HF_SRC_ROOT=/root/src",
+        "HF_ENV_ROOT=/root/env",
+        "NIFT_BIN=/root/bin/nift-4.24.0"
+      ],
+      "rc": 0,
+      "wall_s": 3.6352,
+      "log": "/root/projects/faithful/benchmarks/raw/eq-incremental.log",
+      "meminfo_before": {
+        "MemTotal": 32865076,
+        "MemAvailable": 31461660,
+        "Cached": 5306420,
+        "Dirty": 388,
+        "Writeback": 116,
+        "SwapTotal": 507900,
+        "SwapFree": 507900
+      },
+      "meminfo_after": {
+        "MemTotal": 32865076,
+        "MemAvailable": 31039248,
+        "Cached": 5306164,
+        "Dirty": 736,
+        "Writeback": 0,
+        "SwapTotal": 507900,
+        "SwapFree": 507900
+      },
+      "cgroup": "/sys/fs/cgroup/nhm-v424-hf-eq-incremental-042683b5",
+      "user_s": 2.33,
+      "system_s": 0.38,
+      "max_rss_kib": 271980,
+      "minor_faults": 169198,
+      "major_faults": 3,
+      "fs_inputs": 0,
+      "fs_outputs": 39056,
+      "voluntary_ctx": 186,
+      "involuntary_ctx": 22,
+      "swaps": 0,
+      "cg_peak_current_mib": 301.78,
+      "cg_peak_anon_mib": 283.01,
+      "cg_peak_file_mib": 20.3,
+      "cg_peak_swap_mib": 0.0,
+      "cg_samples": 73,
+      "stdout_tail": "     \"seconds\": 0.173,\n      \"written\": 3,\n      \"checked\": 1747,\n      \"removed\": 0\n    },\n    \"llms\": {\n      \"seconds\": 0.228,\n      \"changed\": 2,\n      \"bytes\": 45587120\n    },\n    \"sitemap\": {\n      \"seconds\": 0.013,\n      \"urls\": 1751,\n      \"changed\": false\n    },\n    \"api\": {\n      \"seconds\": 0.08,\n      \"changed\": 1,\n      \"indexes\": [\n        {\n          \"collection\": \"transformers\",\n          \"language\": \"en\",\n          \"url\": \"/api/transformers-en.json\",\n          \"pages\": 616,\n          \"symbols\": 7886\n        },\n        {\n          \"collection\": \"hub\",\n          \"language\": \"en\",\n          \"url\": \"/api/hub-en.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"huggingface_hub\",\n          \"language\": \"en\",\n          \"url\": \"/api/huggingface_hub-en.json\",\n          \"pages\": 23,\n          \"symbols\": 684\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"en\",\n          \"url\": \"/api/diffusers-en.json\",\n          \"pages\": 303,\n          \"symbols\": 2448\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"ja\",\n          \"url\": \"/api/diffusers-ja.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"ko\",\n          \"url\": \"/api/diffusers-ko.json\",\n          \"pages\": 1,\n          \"symbols\": 12\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"pt\",\n          \"url\": \"/api/diffusers-pt.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"zh\",\n          \"url\": \"/api/diffusers-zh.json\",\n          \"pages\": 1,\n          \"symbols\": 2\n        },\n        {\n          \"collection\": \"datasets\",\n          \"language\": \"en\",\n          \"url\": \"/api/datasets-en.json\",\n          \"pages\": 5,\n          \"symbols\": 478\n        }\n      ]\n    },\n    \"seconds\": 0.562\n  },\n  \"total_seconds\": 3.536\n}\n"
+    },
+    "clean": {
+      "label": "hf-eq-clean",
+      "cmd": [
+        "/root/projects/faithful/.venv/bin/python",
+        "/root/projects/faithful/scripts/build.py",
+        "--cold",
+        "--profile"
+      ],
+      "cwd": "/root/projects/faithful",
+      "env": [
+        "HF_SRC_ROOT=/root/src",
+        "HF_ENV_ROOT=/root/env",
+        "NIFT_BIN=/root/bin/nift-4.24.0"
+      ],
+      "rc": 0,
+      "wall_s": 99.3136,
+      "log": "/root/projects/faithful/benchmarks/raw/eq-clean.log",
+      "meminfo_before": {
+        "MemTotal": 32865076,
+        "MemAvailable": 31074680,
+        "Cached": 5306168,
+        "Dirty": 368,
+        "Writeback": 0,
+        "SwapTotal": 507900,
+        "SwapFree": 507900
+      },
+      "meminfo_after": {
+        "MemTotal": 32865076,
+        "MemAvailable": 31151164,
+        "Cached": 5306324,
+        "Dirty": 517228,
+        "Writeback": 0,
+        "SwapTotal": 507900,
+        "SwapFree": 507900
+      },
+      "cgroup": "/sys/fs/cgroup/nhm-v424-hf-eq-clean-f495f63c",
+      "user_s": 440.03,
+      "system_s": 3.07,
+      "max_rss_kib": 268412,
+      "minor_faults": 708577,
+      "major_faults": 14,
+      "fs_inputs": 0,
+      "fs_outputs": 1298872,
+      "voluntary_ctx": 5445,
+      "involuntary_ctx": 13825,
+      "swaps": 0,
+      "cg_peak_current_mib": 1408.99,
+      "cg_peak_anon_mib": 748.92,
+      "cg_peak_file_mib": 724.41,
+      "cg_peak_swap_mib": 0.0,
+      "cg_samples": 1969,
+      "stdout_tail": "\": 0\n    },\n    \"llms\": {\n      \"seconds\": 0.323,\n      \"changed\": 19,\n      \"bytes\": 45587120\n    },\n    \"sitemap\": {\n      \"seconds\": 0.013,\n      \"urls\": 1751,\n      \"changed\": true\n    },\n    \"api\": {\n      \"seconds\": 0.611,\n      \"changed\": 959,\n      \"indexes\": [\n        {\n          \"collection\": \"transformers\",\n          \"language\": \"en\",\n          \"url\": \"/api/transformers-en.json\",\n          \"pages\": 616,\n          \"symbols\": 7886\n        },\n        {\n          \"collection\": \"hub\",\n          \"language\": \"en\",\n          \"url\": \"/api/hub-en.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"huggingface_hub\",\n          \"language\": \"en\",\n          \"url\": \"/api/huggingface_hub-en.json\",\n          \"pages\": 23,\n          \"symbols\": 684\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"en\",\n          \"url\": \"/api/diffusers-en.json\",\n          \"pages\": 303,\n          \"symbols\": 2448\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"ja\",\n          \"url\": \"/api/diffusers-ja.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"ko\",\n          \"url\": \"/api/diffusers-ko.json\",\n          \"pages\": 1,\n          \"symbols\": 12\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"pt\",\n          \"url\": \"/api/diffusers-pt.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"zh\",\n          \"url\": \"/api/diffusers-zh.json\",\n          \"pages\": 1,\n          \"symbols\": 2\n        },\n        {\n          \"collection\": \"datasets\",\n          \"language\": \"en\",\n          \"url\": \"/api/datasets-en.json\",\n          \"pages\": 5,\n          \"symbols\": 478\n        }\n      ]\n    },\n    \"seconds\": 10.946\n  },\n  \"total_seconds\": 99.213,\n  \"output_files\": 4689,\n  \"output_bytes\": 284710095,\n  \"html_pages\": 1751\n}\n"
+    },
+    "reset": {
+      "label": "hf-eq-reset",
+      "cmd": [
+        "/root/projects/faithful/.venv/bin/python",
+        "/root/projects/faithful/scripts/build.py"
+      ],
+      "cwd": "/root/projects/faithful",
+      "env": [
+        "HF_SRC_ROOT=/root/src",
+        "HF_ENV_ROOT=/root/env",
+        "NIFT_BIN=/root/bin/nift-4.24.0"
+      ],
+      "rc": 0,
+      "wall_s": 3.6296,
+      "log": "/root/projects/faithful/benchmarks/raw/eq-reset.log",
+      "meminfo_before": {
+        "MemTotal": 32865076,
+        "MemAvailable": 31167096,
+        "Cached": 5306376,
+        "Dirty": 517332,
+        "Writeback": 0,
+        "SwapTotal": 507900,
+        "SwapFree": 507900
+      },
+      "meminfo_after": {
+        "MemTotal": 32865076,
+        "MemAvailable": 31054672,
+        "Cached": 5306260,
+        "Dirty": 480096,
+        "Writeback": 0,
+        "SwapTotal": 507900,
+        "SwapFree": 507900
+      },
+      "cgroup": "/sys/fs/cgroup/nhm-v424-hf-eq-reset-ddba6c8a",
+      "user_s": 2.36,
+      "system_s": 0.35,
+      "max_rss_kib": 271528,
+      "minor_faults": 169159,
+      "major_faults": 5,
+      "fs_inputs": 0,
+      "fs_outputs": 39032,
+      "voluntary_ctx": 178,
+      "involuntary_ctx": 20,
+      "swaps": 0,
+      "cg_peak_current_mib": 302.27,
+      "cg_peak_anon_mib": 283.23,
+      "cg_peak_file_mib": 20.29,
+      "cg_peak_swap_mib": 0.0,
+      "cg_samples": 73,
+      "stdout_tail": "     \"seconds\": 0.174,\n      \"written\": 3,\n      \"checked\": 1747,\n      \"removed\": 0\n    },\n    \"llms\": {\n      \"seconds\": 0.228,\n      \"changed\": 2,\n      \"bytes\": 45587063\n    },\n    \"sitemap\": {\n      \"seconds\": 0.013,\n      \"urls\": 1751,\n      \"changed\": false\n    },\n    \"api\": {\n      \"seconds\": 0.08,\n      \"changed\": 1,\n      \"indexes\": [\n        {\n          \"collection\": \"transformers\",\n          \"language\": \"en\",\n          \"url\": \"/api/transformers-en.json\",\n          \"pages\": 616,\n          \"symbols\": 7886\n        },\n        {\n          \"collection\": \"hub\",\n          \"language\": \"en\",\n          \"url\": \"/api/hub-en.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"huggingface_hub\",\n          \"language\": \"en\",\n          \"url\": \"/api/huggingface_hub-en.json\",\n          \"pages\": 23,\n          \"symbols\": 684\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"en\",\n          \"url\": \"/api/diffusers-en.json\",\n          \"pages\": 303,\n          \"symbols\": 2448\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"ja\",\n          \"url\": \"/api/diffusers-ja.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"ko\",\n          \"url\": \"/api/diffusers-ko.json\",\n          \"pages\": 1,\n          \"symbols\": 12\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"pt\",\n          \"url\": \"/api/diffusers-pt.json\",\n          \"pages\": 0,\n          \"symbols\": 0\n        },\n        {\n          \"collection\": \"diffusers\",\n          \"language\": \"zh\",\n          \"url\": \"/api/diffusers-zh.json\",\n          \"pages\": 1,\n          \"symbols\": 2\n        },\n        {\n          \"collection\": \"datasets\",\n          \"language\": \"en\",\n          \"url\": \"/api/datasets-en.json\",\n          \"pages\": 5,\n          \"symbols\": 478\n        }\n      ]\n    },\n    \"seconds\": 0.563\n  },\n  \"total_seconds\": 3.523\n}\n"
+    },
+    "inc_files": 4663,
+    "clean_files": 4663,
+    "missing": [],
+    "missing_count": 0,
+    "extra": [],
+    "extra_count": 0,
+    "diff": [],
+    "diff_count": 0,
+    "equivalent": true
   }
 }

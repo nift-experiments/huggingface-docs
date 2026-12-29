@@ -1,0 +1,59 @@
+{
+  "label": "target-ten_pages-forced-r3",
+  "cmd": [
+    "/root/bin/nift-4.24.0",
+    "build",
+    "docs/huggingface_hub/main/en/concepts/git_vs_http",
+    "docs/huggingface_hub/main/en/concepts/migration",
+    "docs/huggingface_hub/main/en/concepts/migration_v2",
+    "docs/huggingface_hub/main/en/concepts/sandbox",
+    "docs/huggingface_hub/main/en/guides/buckets",
+    "docs/huggingface_hub/main/en/guides/cli",
+    "docs/huggingface_hub/main/en/guides/cli-extensions",
+    "docs/huggingface_hub/main/en/guides/collections",
+    "docs/huggingface_hub/main/en/guides/community",
+    "docs/huggingface_hub/main/en/guides/download"
+  ],
+  "cwd": "/root/projects/faithful",
+  "env": [
+    "NIFT_SKIP_PREPARE=1"
+  ],
+  "rc": 0,
+  "wall_s": 0.0508,
+  "log": "/root/projects/faithful/benchmarks/raw/target-ten_pages-forced-r3.log",
+  "meminfo_before": {
+    "MemTotal": 32865076,
+    "MemAvailable": 31986316,
+    "Cached": 8268920,
+    "Dirty": 5788,
+    "Writeback": 0,
+    "SwapTotal": 507900,
+    "SwapFree": 507900
+  },
+  "meminfo_after": {
+    "MemTotal": 32865076,
+    "MemAvailable": 31986888,
+    "Cached": 8269492,
+    "Dirty": 6360,
+    "Writeback": 0,
+    "SwapTotal": 507900,
+    "SwapFree": 507900
+  },
+  "cgroup": "/sys/fs/cgroup/nhm-v424-target-ten_pages-forced--987ee836",
+  "user_s": 0.04,
+  "system_s": 0.01,
+  "max_rss_kib": 14596,
+  "minor_faults": 2302,
+  "major_faults": 0,
+  "fs_inputs": 0,
+  "fs_outputs": 1264,
+  "voluntary_ctx": 43,
+  "involuntary_ctx": 5,
+  "swaps": 0,
+  "cg_peak_current_mib": 1.31,
+  "cg_peak_anon_mib": 0.1,
+  "cg_peak_file_mib": 0.62,
+  "cg_peak_swap_mib": 0.0,
+  "cg_samples": 2,
+  "stdout_tail": "Documentation preparation already completed.\n\ud83d\udce6 all 10 specified files built successfully\ntime taken: 0.018854 seconds\n"
+}

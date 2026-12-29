@@ -1,0 +1,49 @@
+{
+  "label": "mode-modified-route-restore",
+  "cmd": [
+    "/root/bin/nift-4.24.0",
+    "build"
+  ],
+  "cwd": "/root/projects/faithful",
+  "env": [
+    "NIFT_SKIP_PREPARE=1"
+  ],
+  "rc": 0,
+  "wall_s": 0.1011,
+  "log": "/root/projects/faithful/benchmarks/raw/mode-modified-route-restore.log",
+  "meminfo_before": {
+    "MemTotal": 32865076,
+    "MemAvailable": 32038472,
+    "Cached": 8262436,
+    "Dirty": 3064,
+    "Writeback": 0,
+    "SwapTotal": 507900,
+    "SwapFree": 507900
+  },
+  "meminfo_after": {
+    "MemTotal": 32865076,
+    "MemAvailable": 32036204,
+    "Cached": 8262436,
+    "Dirty": 3068,
+    "Writeback": 0,
+    "SwapTotal": 507900,
+    "SwapFree": 507900
+  },
+  "cgroup": "/sys/fs/cgroup/nhm-v424-mode-modified-route-rest-f15ebce0",
+  "user_s": 0.04,
+  "system_s": 0.01,
+  "max_rss_kib": 14592,
+  "minor_faults": 3008,
+  "major_faults": 0,
+  "fs_inputs": 0,
+  "fs_outputs": 264,
+  "voluntary_ctx": 398,
+  "involuntary_ctx": 1,
+  "swaps": 0,
+  "cg_peak_current_mib": 7.11,
+  "cg_peak_anon_mib": 5.98,
+  "cg_peak_file_mib": 0.13,
+  "cg_peak_swap_mib": 0.0,
+  "cg_samples": 3,
+  "stdout_tail": "Documentation preparation already completed.\nbuilt docs/transformers/main/en/quicktour\n    \u21b3 dependency changed: generated/data/routes/docs/transformers/main/en/quicktour.json\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.056467 seconds\n"
+}
